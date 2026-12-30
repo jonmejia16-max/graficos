@@ -19,7 +19,9 @@ Biblioteca gráfica reutilizable para Pepito Cartas, SKYBOUND, Millonario Live, 
 - [ambientCG](https://ambientcg.com/)
 - [Kenney](https://kenney.nl/assets)
 - [SVG Cards](https://github.com/htdebeer/SVG-cards): candidato para naipes tradicionales.
-- OpenDecks, Block52 Cards y React TTRPG Cards: candidatos mencionados anteriormente; localizar y verificar repositorio exacto antes de usar.
+- [Public Domain and CC0 Playing Cards (antes OpenDecks)](https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards): baraja francesa de 54 cartas en SVG y PNG; CC0 declarada por el repositorio.
+- [Block52 Cards](https://github.com/block52/cards): naipes SVG y fichas; licencia MIT indicada en su README.
+- [React TTRPG Cards](https://github.com/strangeworlder/react-ttrpg-cards): reparto animado de cartas 3D con físicas Rapier para React; licencia MIT declarada. Evaluar rendimiento antes de integrar en móvil.
 
 ## Animaciones y efectos
 - [Three Quarks](https://github.com/Alchemist0823/three.quarks)
