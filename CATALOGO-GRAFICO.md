@@ -34,6 +34,22 @@ Biblioteca gráfica reutilizable para Pepito Cartas, SKYBOUND, Millonario Live, 
 - [Rive](https://github.com/rive-app)
 - [Lottie Android](https://github.com/airbnb/lottie-android)
 
+- [Motion Canvas](https://github.com/motion-canvas/motion-canvas): intros y animaciones explicativas.
+- [gifenc](https://github.com/mattdesl/gifenc): exportación GIF.
+- [Motion](https://github.com/motiondivision/motion): transiciones y microinteracciones web.
+- [TweenJS](https://github.com/CreateJS/TweenJS): interpolación de cartas y objetos.
+- [Remotion](https://github.com/remotion-dev/remotion): producción de video programática; revisar condiciones de licencia.
+- [Two.js](https://github.com/jonobr1/two.js): gráficos vectoriales 2D.
+- [Lottie Web](https://github.com/airbnb/lottie-web): animaciones vectoriales web.
+- [Ola](https://github.com/franciscop/ola): interpolación suave.
+- [Manim](https://github.com/ManimCommunity/manim): animaciones educativas.
+- [Konva](https://github.com/konvajs/konva): lienzos interactivos 2D.
+- [Shifty](https://github.com/jeremyckahn/shifty): interpolación y animación.
+- [Lume](https://github.com/lume/lume): interfaces web 3D.
+- [Recordmee](https://recordmee.com): servicio de grabación y demostraciones; gratuidad y disponibilidad pendientes de comprobar.
+
+Nota: referencias candidatas del 30-12-2026; enlaces abreviados reconstruidos según nombres probables, pendientes de validación. Blender ya figura en motores; no duplicar.
+
 ## Avatares e iconos
 - [DiceBear](https://github.com/dicebear/dicebear)
 - [Game Icons](https://github.com/game-icons/icons)
